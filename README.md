@@ -1,3 +1,5 @@
+**🇬🇧 English** | [🇹🇷 Türkçe](README_TR.md)
+
 # Raspberry Pi Smart Energy Assistant
 
 A voice- and gesture-controlled smart home assistant built for Raspberry Pi. It manages household devices (lamp, TV, water pump), monitors soil moisture, provides smart watering, and offers habit-based reminders — all through Turkish voice commands and hand gestures.

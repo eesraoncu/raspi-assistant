@@ -1,3 +1,5 @@
+[🇬🇧 English](README.md) | **🇹🇷 Türkçe**
+
 # Raspberry Pi Akıllı Enerji Asistanı
 
 Raspberry Pi için geliştirilmiş, sesle ve el hareketleriyle kontrol edilebilen akıllı ev asistanı. Ev cihazlarını (lamba, TV, su pompası) yönetir, toprak nemini izler, akıllı sulama yapar ve kullanım alışkanlıklarınıza göre hatırlatıcılar sunar — tüm bunları Türkçe sesli komutlar ve el hareketleriyle gerçekleştirir.
