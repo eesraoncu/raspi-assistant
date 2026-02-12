@@ -1,0 +1,94 @@
+# =====================
+# Virtual Environments
+# =====================
+venv/
+env/
+.venv/
+.env/
+whisper/env/
+
+# =====================
+# Python Cache
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# =====================
+# ONNX / ML Models
+# =====================
+*.onnx
+*.task
+models/
+hand_landmark_palm.onnx
+
+# =====================
+# Whisper Models
+# =====================
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.pkl
+*.pickle
+
+# =====================
+# TTS Models & Audio
+# =====================
+*.wav
+*.mp3
+*.ogg
+*.flac
+tts.wav
+
+# =====================
+# Database
+# =====================
+*.db
+*.sqlite
+*.sqlite3
+database/assistant.db
+
+# =====================
+# Logs
+# =====================
+logs/
+*.log
+
+# =====================
+# Archives
+# =====================
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.7z
+*.gz
+*.bz2
+
+# =====================
+# OS Files
+# =====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================
+# IDE / Editor
+# =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/
+
+# =====================
+# Byte-compiled / Build
+# =====================
+build/
+dist/
+*.egg-info/
+*.egg
